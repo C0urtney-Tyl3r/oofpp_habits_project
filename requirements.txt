@@ -1,0 +1,4 @@
+#Python 3.7 or later
+#No third-party libraries required to run the app(uses only the Python standard library)
+#Install pytest, in the terminal, type 'pip install pytest'
+pytest

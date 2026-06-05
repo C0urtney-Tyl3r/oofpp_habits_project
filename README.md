@@ -1,4 +1,5 @@
 # Habit Tracker
+
 A command-line habit tracking application built with Python, using object-oriented and functional programming principles. Users can create, manage, and analyse daily and weekly habits, track streaks, and monitor their progress over time.
 
 ---
